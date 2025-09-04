@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Forecast</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            text-align: center;
+        }
+        .forecast-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 600px;
+            margin: auto;
+            margin-top: 20px;
+            border: 1px solid #ccc;
+            padding: 10px;
+        }
+        .day {
+            flex-grow: 1;
+            text-align: center;
+        }
+        .icon {
+            text-align: center;
+            font-size: 30px;
+        }
+        .temperature {
+            text-align: center;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Weather Forecast</h1>
+    
+    <div class="forecast-container">
+        <div class="day">
+            <div class="icon">☀️</div>
+            <div class="temperature">24°C</div>
+            <div class="description">Sunny</div>
+        </div>
+        <div class="day">
+            <div class="icon">🌤️</div>
+            <div class="temperature">19°C</div>
+            <div class="description">Partly Cloudy</div>
+        </div>
+        <div class="day">
+            <div class="icon">🌧️</div>
+            <div class="temperature">17°C</div>
+            <div class="description">Rainy</div>
+        </div>
+        <div class="day">
+            <div class="icon">☁️</div>
+            <div class="temperature">20°C</div>
+            <div class="description">Cloudy</div>
+        </div>
+    </div>
+</body>
+</html>
